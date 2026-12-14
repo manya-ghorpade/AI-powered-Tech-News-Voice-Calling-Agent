@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // OpenCode V2 keeps named servers under mcp.servers.
+  "mcp": {
+    "servers": {
+      // Official hosted ElevenLabs MCP server.
+      // Remote servers use OAuth by default; no API key is stored in this file.
+      // If your workspace uses India data residency, change the URL to:
+      //   https://api.in.residency.elevenlabs.io/v1/mcp
+      "elevenlabs": {
+        "type": "remote",
+        "url": "https://api.elevenlabs.io/v1/mcp"
+      }
+    }
+  }
+}

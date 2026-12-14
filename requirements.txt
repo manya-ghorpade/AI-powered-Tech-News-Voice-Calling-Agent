@@ -1,0 +1,4 @@
+# Local tooling only. The voice agent itself runs on ElevenLabs + Twilio,
+# so no web framework or telephony SDK is required here.
+python-dotenv>=1.0.1,<2.0
+pytest>=8.2,<9.0
